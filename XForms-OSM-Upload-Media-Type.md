@@ -149,21 +149,54 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
 </h:html>
 ```
 
-## Excel XLS Choices Tab
+## Excel XLS `survey` Tab
 
-| list name    | name               | label               |
-| -----------  | ------------------ | ------------------- |
-| osm_building | name		    | _unimplemented_     |
-| osm_building | name:fr	    | _ignore what is_    |
-| osm_building | building	    | _in this column_    |
-| osm_building | addr:house number  |	                  |
-| osm_building | addr:street	    |	                  |
-| osm_building | addr:city          |                     |
-| osm_building | addr:postcode      |                     |
+The example XForms XML survey that you see above would have the following 
+Excel tab data
+
+| list name         | name               | label                        | hint                      |
+| ----------------- | ------------------ | ---------------------------- | ------------------------- |
+| photo             | photo              | Photo of Building            | Preferably including Sign |
+| osm osm_road      | osm_road           | Road                         | Nearest Road to Building  |
+| osm osm_building  | osm_building       | Building                     | Surveyed Building         |
+| select_one colors | bdg_color          | Color of Building            | Most common color         |
+| end               | form_completed     |                              |                           |
+
+
+## Excel XLS `osm` Tab
+
+We store the lists of OSM Tags in a separate osm tab in Excel, similar to
+what you find in the choice tab -- except this is exclusively for OpenStreetMap
+oriented data.
+
+| list name                      | name               | label               |
+| -----------------------------  | ------------------ | ------------------- |
+| osm_building                   | name		      | Name of Building    |
+| osm_building                   | name:fr	      | Nom en Francais     |
+| osm_building                   | addr:housenumber   | House Number        |
+| osm_building                   | addr:street	      | Street Name         |
+| osm_building                   | addr:city          | City                |
+| osm_building                   | addr:postcode      | Zip Code            |
+| osm_building amenity:education |                    |                     |
+|                                |                    |                     |
+| building                       | yes                | Yes                 |
+| building                       | no                 | No                  |
+|                                |                    |                     |
+| amenity:education              | school             | School              |
+| amenity:education              | high school        | High School         |
+| amenity:education              | university         | University          |
+|                                |                    |                     |
+| amenity:health                 | clinic             | Clinic              |
+| amenity:health                 | hospital           | Hospital            |
+|                                |                    |                     |
+| osm_road                       | name               | Name of Road        |
+| osm_road                       | highway            | Highway Type        |
+| osm_road                       | maxspeed           | Speed Limit         |
+| osm_road                       | maxspeed:winter    | Winter Speed Limit  |
+
 
 ## ODK Collect OSM Question
 
 Below, you can see the first UI iteration of an OSM form question showing a launch button and a list of the required OSM tags: 
 ![OSM Question](http://wiki.theoutpost.io/files/img/screenshots/osm-question-showing-tags.png)
-
 
