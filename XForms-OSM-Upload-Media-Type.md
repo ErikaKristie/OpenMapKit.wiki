@@ -89,21 +89,41 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
     <upload ref="/data/osm_road" mediatype="osm/*">
       <label ref="jr:itext('/data/osm_road:label')"/>
       <hint ref="jr:itext('/data/osm_road:hint')"/>
-      <tag>highway</tag>
-      <tag>name</tag>
-      <tag>maxspeed</tag>
-      <tag>maxspeed:winter</tag>
+      		
+      <tag key="highway">
+        <label>highway</label>
+      </tag>		
+      <tag key="name">
+        <label>Name</label>
+      </tag>		
+      <tag key="maxspeed">
+        <label>maxspeed</label>
+      </tag>		
+      <tag key="maxspeed:winter">
+        <label>maxspeed:winter</label>
+      </tag>
     </upload>
-    <upload ref="/data/osm_building" mediatype="osm/*">
-      <label ref="jr:itext('/data/osm_building:label')"/>
-      <hint ref="jr:itext('/data/osm_building:hint')"/>
-      <tag>name</tag>
-      <tag>name:fr</tag>
-      <tag>building</tag>
-      <tag>addr:housenumber</tag>
-      <tag>addr:street</tag>
-      <tag>addr:city</tag>
-      <tag>addr:postcode</tag>
+    <upload ref="/data/osm_road" mediatype="osm/*">
+      <label ref="jr:itext('/data/osm_road:label')"/>
+      <hint ref="jr:itext('/data/osm_road:hint')"/>
+    </upload>		
+      <tag key="name">
+        <label>Name</label>
+      </tag>
+      <tag key="name:fr">
+        <label>Nom en Francais</label>
+      </tag>
+      <tag key="building_type">
+        <label>Building Type</tag>
+        <item>
+            <value>office</value>
+            <label>ofisi<label>
+        </item>
+        <item>
+            <value>church</value>
+            <label>Kanisa<label>
+        </item>
+      </tag>
     </upload>
     <select1 ref="/data/fav_color">
       <label ref="jr:itext('/data/fav_color:label')"/>
