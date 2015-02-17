@@ -8,7 +8,7 @@ https://bitbucket.org/m.sundt/javarosa/branch/OpenStreetMap#diff
 
 A compiled JavaRosa build with these changes available here:
 
-https://www.dropbox.com/s/h8y7a9mt7tubm7r/javarosa-libraries-osm-2015-02-05.jar
+https://www.dropbox.com/s/nl56ww2re904s61/javarosa-libraries-osm-2015-02-17.jar
 
 ## OSM XForms XML Example
 
