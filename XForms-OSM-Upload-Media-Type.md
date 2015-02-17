@@ -115,11 +115,11 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
         <label>Building Type</label>
         <item>
             <value>office</value>
-            <label>ofisi<label>
+            <label>ofisi</label>
         </item>
         <item>
             <value>church</value>
-            <label>Kanisa<label>
+            <label>Kanisa</label>
         </item>
       </tag>
     </upload>
@@ -197,4 +197,3 @@ oriented data.
 
 Below, you can see the first UI iteration of an OSM form question showing a launch button and a list of the required OSM tags: 
 ![OSM Question](http://wiki.theoutpost.io/files/img/screenshots/osm-question-showing-tags.png)
-
