@@ -4,9 +4,9 @@ Since an XForm can define required tags for an OSM Feature along with potential 
 
 ```
 TAG_KEYS = [tagKey]
-TAG_LABEL:tagKey = label
-TAG_VALUES:tagKey = [tagValue]
-TAG_VALUE_LABEL:tagValue = label
+TAG_LABEL.tagKey = label
+TAG_VALUES.tagKey = [tagValue]
+TAG_VALUE_LABEL.tagKey.tagValue = label
 ```
 
 The left side of the equals sign is the key to the extra. `[]` denotes that the value is an array. 
