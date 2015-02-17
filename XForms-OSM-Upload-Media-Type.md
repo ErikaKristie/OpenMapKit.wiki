@@ -112,7 +112,7 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
         <label>Nom en Francais</label>
       </tag>
       <tag key="building_type">
-        <label>Building Type</tag>
+        <label>Building Type</label>
         <item>
             <value>office</value>
             <label>ofisi<label>
