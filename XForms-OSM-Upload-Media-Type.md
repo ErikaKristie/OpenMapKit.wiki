@@ -88,8 +88,7 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
     </upload>
     <upload ref="/data/osm_road" mediatype="osm/*">
       <label ref="jr:itext('/data/osm_road:label')"/>
-      <hint ref="jr:itext('/data/osm_road:hint')"/>
-      		
+      <hint ref="jr:itext('/data/osm_road:hint')"/>	
       <tag key="highway">
         <label>highway</label>
       </tag>		
@@ -105,8 +104,7 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
     </upload>
     <upload ref="/data/osm_road" mediatype="osm/*">
       <label ref="jr:itext('/data/osm_road:label')"/>
-      <hint ref="jr:itext('/data/osm_road:hint')"/>
-    </upload>		
+      <hint ref="jr:itext('/data/osm_road:hint')"/>		
       <tag key="name">
         <label>Name</label>
       </tag>
