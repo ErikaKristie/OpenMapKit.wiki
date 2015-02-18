@@ -1,6 +1,6 @@
 Today we are getting together _Release 1_ for testing and evaluation by Red Cross and Ona. This will be worked on further throughout the day, so expect a better version to be posted.
 
-You can browse to this wiki on your phone and download these APKs directly. Simply find the API in your file browser, and select it.
+You can browse to this wiki on your phone and download these APKs directly. Simply find the APK in your file browser, and select it on your phone.
 
 ### ODK Collect
 
