@@ -1,0 +1,40 @@
+# Release 1
+
+Today we are getting together Release 1 for testing and evaluation by Red Cross and Ona. This will be worked on further throughout the day, so expect a better version to be posted.
+
+You can browse to this wiki on your phone and download these APKs directly. Simply find the API in your file browser, and select it.
+
+### ODK Collect
+
+Since ODK Collect has been modified to work with OpenMapKit, you will need to install the following upadated APK of ODK Collect:
+
+https://www.dropbox.com/s/iqdrw3vd4kvtrsi/ODKCollect_OSMv1.apk
+
+### OpenMapKit
+
+You can download the current build of OpenMapKit here:
+
+https://www.dropbox.com/s/r6t14yogdiyeuav/OpenMapKit_v1.apk
+
+We will most likely be renaming OpenMapKit to something else, like **OSM Tagger**. 
+
+### MBTiles
+
+We have an example offline basemap in MBTiles format.
+
+https://www.dropbox.com/s/0vgkkgtcnwpjzs1/dhaka2015-01-02.mbtiles
+
+In _Windows Explorer_ or Mac's _Android File Transfer_, put the MBTiles in `openmapkit/mbtiles/`.
+
+### OSM XML
+
+We also have two example OSM files to use. The smaller one loads immediately:
+
+https://www.dropbox.com/s/j0nsb7ib7hq7d33/dhaka_roads_buildings_hospitals_tiny.osm
+
+This larger one takes several seconds to load:
+
+https://www.dropbox.com/s/fcs0g0w9ajsx33z/dhaka_roads_buildings_hospitals_med.osm
+
+Put one or both of these files in `openmapkit/osm/`. Whatever is in the directory will be loaded automatically.
+
