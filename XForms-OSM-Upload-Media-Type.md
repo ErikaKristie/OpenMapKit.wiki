@@ -17,10 +17,10 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
 ```xml
 <h:html xmlns="http://www.w3.org/2002/xforms" xmlns:h="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:jr="http://openrosa.org/javarosa">
   <h:head>
-    <h:title>osm_upload_type_many_tags</h:title>
+    <h:title>ona_osm_tag4</h:title>
     <model>
       <instance>
-        <data id="build_nh-test_1416094424">
+        <data id="ona_osm_tag4">
           <meta>
             <instanceID/>
           </meta>
@@ -88,23 +88,23 @@ This is an example XForms Form XML that utilizes the OSM Upload Media Type:
     </upload>
     <upload ref="/data/osm_road" mediatype="osm/*">
       <label ref="jr:itext('/data/osm_road:label')"/>
-      <hint ref="jr:itext('/data/osm_road:hint')"/>	
+      <hint ref="jr:itext('/data/osm_road:hint')"/> 
       <tag key="highway">
         <label>highway</label>
-      </tag>		
+      </tag>        
       <tag key="name">
         <label>Name</label>
-      </tag>		
+      </tag>        
       <tag key="maxspeed">
         <label>maxspeed</label>
-      </tag>		
+      </tag>        
       <tag key="maxspeed:winter">
         <label>maxspeed:winter</label>
       </tag>
     </upload>
-    <upload ref="/data/osm_road" mediatype="osm/*">
-      <label ref="jr:itext('/data/osm_road:label')"/>
-      <hint ref="jr:itext('/data/osm_road:hint')"/>		
+    <upload ref="/data/osm_building" mediatype="osm/*">
+      <label ref="jr:itext('/data/osm_building:label')"/>
+      <hint ref="jr:itext('/data/osm_building:hint')"/>     
       <tag key="name">
         <label>Name</label>
       </tag>
