@@ -1,4 +1,4 @@
-Today we are getting together _Release 1_ for testing and evaluation by Red Cross and Ona. This will be worked on further throughout the day, so expect a better version to be posted.
+Today we are getting together _Alpha Release_ for testing and evaluation by Red Cross and Ona. This will be worked on further throughout the day, so expect a better version to be posted.
 
 You can browse to this wiki on your phone and download these APKs directly. Simply find the APK in your file browser, and select it on your phone.
 
@@ -19,8 +19,6 @@ Put this file in `odk/forms/` using _Windows Explorer_ or Mac's _Android File Tr
 You can download the current build of OpenMapKit here:
 
 https://www.dropbox.com/s/r6t14yogdiyeuav/OpenMapKit_v1.apk
-
-We will most likely be renaming OpenMapKit to something else, like **OSM Tagger**. 
 
 ### MBTiles
 
