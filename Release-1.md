@@ -40,4 +40,6 @@ This larger one takes several seconds to load:
 
 https://www.dropbox.com/s/fcs0g0w9ajsx33z/dhaka_roads_buildings_hospitals_med.osm
 
-Put one or both of these files in `openmapkit/osm/`. Whatever is in the directory will be loaded automatically.
+Put one or both of these files in `openmapkit/osm/`. Whatever is in the directory will be loaded automatically. 
+
+We are currently implementing a progress bar that will show these files loading. A selection UI allowing the user to determine which OSM files are loaded would also make sense.
