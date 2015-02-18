@@ -10,7 +10,7 @@ https://www.dropbox.com/s/iqdrw3vd4kvtrsi/ODKCollect_OSMv1.apk
 
 We have an example _XForm_ that we have been developing against:
 
-https://www.dropbox.com/s/4znr0pboda5ar3n/ona_osm_tag3.xml
+https://www.dropbox.com/s/3exgal2x3hnzgbx/ona_osm_tag4.xml
 
 Put this file in `odk/forms/` using _Windows Explorer_ or Mac's _Android File Transfer_.
 
