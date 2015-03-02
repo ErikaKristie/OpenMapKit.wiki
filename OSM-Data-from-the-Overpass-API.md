@@ -43,7 +43,7 @@ The important takeaway is that you need `>` to get all of the nodes you need for
 
 ## Example Queries
 
-### All Buildings in a Given Bounding Box
+### Buildings in a Given Bounding Box
 
 ```
 (
@@ -55,7 +55,7 @@ out meta;
 out meta qt;
 ```
 
-### All Buildings and Roads in a Given Bounding Box
+### Buildings and Roads in a Given Bounding Box
 
 ```
 (
@@ -69,7 +69,7 @@ out meta;
 out meta qt;
 ```
 
-### All Hospitals in a Given Bounding Box
+### Hospitals in a Given Bounding Box
 
 ```
 (
@@ -82,6 +82,45 @@ out meta;
 >;
 out meta qt;
 ```
+
+### Cities
+
+Typically speaking, administrative boundaries are relations composed of many ways. If you want the complete border of a city, you should get the relation and all of the ways and nodes that make up that relation. you can do the [following as such](http://overpass-turbo.eu/s/7Xy):
+
+```
+(
+  relation[place=city]({{bbox}})
+);
+out meta;
+>;
+out meta qt;
+```
+
+This will get you all of the cities in Oregon:
+
+```
+(
+  relation[place=city]["is_in:state_code"="OR"]
+);
+out meta;
+>;
+out meta qt;
+```
+
+### Counties
+
+Similarly, you can get counties:
+
+```
+(
+  relation[border_type=county]({{bbox}})
+);
+out meta;
+>;
+out meta qt;
+
+```
+
 
 ## Saving and Exporting
 
