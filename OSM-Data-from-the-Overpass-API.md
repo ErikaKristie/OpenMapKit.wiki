@@ -83,3 +83,12 @@ out meta;
 out meta qt;
 ```
 
+## Saving and Exporting
+
+You can export OSM XML by clicking on the **Export Button** in Overpass Turbo and selecting:
+
+![Export XML](https://cloud.githubusercontent.com/assets/556367/6449432/7adc4c30-c0d5-11e4-8fcf-b638176a35b7.png)
+
+You can save your queries by clicking the **Save Button**, but this only stores them in your browser's local storage. We recommend either saving the query yourself somewhere or selecting the **Share Button** and keeping the permalink generated. This permalink will provide a reference to the query you made.
+
+![Permalink](https://cloud.githubusercontent.com/assets/556367/6449521/17246f64-c0d6-11e4-8f43-940b1f31827a.png)
