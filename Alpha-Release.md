@@ -6,7 +6,7 @@ You can browse to this wiki on your phone and download these APKs directly. Simp
 
 Since ODK Collect has been modified to work with OpenMapKit, you will need to install the following upadated APK of ODK Collect:
 
-https://www.dropbox.com/s/iqdrw3vd4kvtrsi/ODKCollect_OSMv1.apk
+https://www.dropbox.com/s/yeej6e2nh0yruqs/ODKCollect_OSMv2.apk
 
 We have an example _XForm_ that we have been developing against:
 
