@@ -28,3 +28,10 @@ tl copy -z 13 -Z 19 -b '90.375853 23.700965 90.437307 23.754632' 'http://c.tile.
 * `'http://c.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png'` is the http endpoint for the tiles
 * `mbtiles://./dhaka.mbtiles` is the MBTiles file the scraped PNGs will be saved to
 
+# Pregenerated Offline MBTiles Basemaps
+
+Below is a list of links to previously generated MBTiles files to get you started. All you need to do to use them is to drag and drop them into the `openmapkit/mbitles` directory on your Android phone.
+
+## Humanitarian OpenStreetMap
+
+* [Dhaka, Bangladesh - Jan 2 2015](https://www.dropbox.com/s/0vgkkgtcnwpjzs1/dhaka2015-01-02.mbtiles)
