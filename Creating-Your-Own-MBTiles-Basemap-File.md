@@ -40,3 +40,20 @@ Below is a list of links to previously generated MBTiles files to get you starte
 * [Dhaka, Bangladesh - Jan 2 2015](https://www.dropbox.com/s/0vgkkgtcnwpjzs1/dhaka2015-01-02.mbtiles)
     * Zoom 13 - 19
     * Bounding Box: 90.375853 23.700965 90.437307 23.754632
+
+## Preview MBTiles Locally
+
+You can use [tessera](https://github.com/mojodna/tessera) to locally serve your MBTiles file to allow you to preview the basemap you have scraped.
+
+To install:
+
+```sh
+npm install -g tessera
+npm install -g mbtiles
+```
+
+Then, `cd` to the directory with your MBTiles file. To serve, execute:
+
+```sh
+tessera mbtiles://./whatever.mbtiles
+```
