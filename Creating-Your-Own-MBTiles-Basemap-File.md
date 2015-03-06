@@ -1,0 +1,30 @@
+# Overview
+
+MBTiles is a format made by the folks at Mapbox that allows you to store PNG or vector tile sets in a single file. An MBTiles file is actually a SQLite database that follows a specific schema. Check out the [spec](https://github.com/mapbox/mbtiles-spec) to learn more about it.
+
+You can make your own custom map and export an MBTiles file in [Tile Mill](https://www.mapbox.com/tilemill/). Unfortunately, Mapbox removed this functionality from [Mapbox Studio](https://www.mapbox.com/mapbox-studio/).
+
+For the purpose of OpenMapKit, you can easily scrape PNG tiles from an online endpoint and store them in an MBTiles file with a few NodeJS command-line tools.
+
+# Scraping an Online HTTP Tile Endpoint
+
+A node module called [tl](https://www.npmjs.com/package/tl) allows you to scrape an HTTP map tile endpoint for PNG tiles and stuffs them into an MBTiles file. You can install it with the following command:
+
+```sh
+npm install -g tl mbtiles tilelive-http
+```
+
+Now you will have `tl` installed as a globally accessible executable in your shell environment. Switch to whatever directory you want to save your MBTiles file to. The following command will scrape tiles from the Humanitarian OSM Basemap endpoint for Dhaka, Bangladesh.
+
+```sh
+tl copy -z 13 -Z 19 -b '90.375853 23.700965 90.437307 23.754632' 'http://c.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png' mbtiles://./dhaka.mbtiles
+```
+
+* `-z` is the minimum zoom
+* `-Z` is the maximum zoom
+* `'90.375853 23.700965 90.437307 23.754632'` is the bounding box
+    * `southWestLng southWestLat northEastLng northEastLat`
+    * Check out [BBoxFinder.com](http://bboxfinder.com/) to help you get this bounding box coordinate set.
+* `'http://c.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png'` is the http endpoint for the tiles
+* `mbtiles://./dhaka.mbtiles` is the MBTiles file the scraped PNGs will be saved to
+
