@@ -34,4 +34,9 @@ Below is a list of links to previously generated MBTiles files to get you starte
 
 ## Humanitarian OpenStreetMap
 
+* [Harare, Zimbabwe - Mar 6 2015]
+    * Zoom 12 - 20
+    * Bounding Box: 30.878448,-18.049256,31.236534,-17.689166
 * [Dhaka, Bangladesh - Jan 2 2015](https://www.dropbox.com/s/0vgkkgtcnwpjzs1/dhaka2015-01-02.mbtiles)
+    * Zoom 13 - 19
+    * Bounding Box: 90.375853 23.700965 90.437307 23.754632
