@@ -46,9 +46,14 @@ Below is a list of links to previously generated MBTiles files to get you starte
 ## Standard OpenStreetMap
 
 * [Dvizarasekwa, Harare, Zimbabwe - Mar 6 2015]
-    * Zoom 12 - 20
+    * Zoom 13 - 20
     * Bounding Box: -17.820934970719602 30.90642929077148 -17.788573952710493 30.944967269897
     * Command: `tl copy -z 13 -Z 20 -b '30.885143 -17.824980 30.967541 -17.784733' 'http://a.tile.openstreetmap.org/{z}/{x}/{y}.png' mbtiles://./dvizarasekwa-osm.mbtiles`
+
+* [Harare, Zimbabwe - Mar 6 2013]
+    * Zoom 13 - 20
+    * Bounding Box: 
+    * Command: `tl copy -z 13 -Z 20 -b '30.390930 -18.195434 31.709290 -17.551736' 'http://a.tile.openstreetmap.org/{z}/{x}/{y}.png' mbtiles://./harare-osm.mbtiles`
 
 ## Preview MBTiles Locally
 
