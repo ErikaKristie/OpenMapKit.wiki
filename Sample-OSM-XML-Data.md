@@ -13,4 +13,4 @@
 ## [Harare, Zimbabwe](https://www.dropbox.com/s/69lyr7jgnrnwva7/harare.zip?dl=0)
 * Fri Mar 6 2015
 * 4 OSM XML Files
-* 107.5MB Uncompressed
+* 99.1MB Uncompressed
