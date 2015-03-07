@@ -1,5 +1,3 @@
-# Overview
-
 MBTiles is a format made by the folks at Mapbox that allows you to store PNG or vector tile sets in a single file. An MBTiles file is actually a SQLite database that follows a specific schema. Check out the [spec](https://github.com/mapbox/mbtiles-spec) to learn more about it.
 
 You can make your own custom map and export an MBTiles file in [Tile Mill](https://www.mapbox.com/tilemill/). Unfortunately, Mapbox removed this functionality from [Mapbox Studio](https://www.mapbox.com/mapbox-studio/).
@@ -40,7 +38,7 @@ Below is a list of links to previously generated MBTiles files to get you starte
 * [Dvizarasekwa, Harare, Zimbabwe - Mar 6 2015]
     * Zoom 12 - 20
     * Bounding Box: -17.820934970719602 30.90642929077148 -17.788573952710493 30.944967269897
-    * Command: `tl copy -z 13 -Z 19 -b '-17.820934970719602 30.90642929077148 -17.788573952710493 30.944967269897' 'http://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png' mbtiles://./dvizarasekwa-hot.mbtiles`
+    * Command: `tl copy -z 13 -Z 19 -b '30.885143 -17.824980 30.967541 -17.784733' 'http://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png' mbtiles://./dvizarasekwa-hot.mbtiles`
 * [Dhaka, Bangladesh - Jan 2 2015](https://www.dropbox.com/s/0vgkkgtcnwpjzs1/dhaka2015-01-02.mbtiles)
     * Zoom 13 - 19
     * Bounding Box: 90.375853 23.700965 90.437307 23.754632
@@ -50,7 +48,7 @@ Below is a list of links to previously generated MBTiles files to get you starte
 * [Dvizarasekwa, Harare, Zimbabwe - Mar 6 2015]
     * Zoom 12 - 20
     * Bounding Box: -17.820934970719602 30.90642929077148 -17.788573952710493 30.944967269897
-    * Command: `tl copy -z 13 -Z 20 -b '-17.820934970719602 30.90642929077148 -17.788573952710493 30.944967269897' 'http://a.tile.openstreetmap.org/{z}/{x}/{y}.png' mbtiles://./dvizarasekwa-osm.mbtiles`
+    * Command: `tl copy -z 13 -Z 20 -b '30.885143 -17.824980 30.967541 -17.784733' 'http://a.tile.openstreetmap.org/{z}/{x}/{y}.png' mbtiles://./dvizarasekwa-osm.mbtiles`
 
 ## Preview MBTiles Locally
 
