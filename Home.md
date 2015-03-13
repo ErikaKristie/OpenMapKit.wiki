@@ -5,6 +5,7 @@ To use OpenMapKit, you will need to do the following:
 * Install OpenDataKit Collect on your mobile device.
 * Get a set of basemap tiles in mbtiles format and transfer it to your device (see [Creating Your Own MBTiles Basemap File](Creating Your Own MBTiles Basemap File))
 * Get an extract of OpenStreetMap data for your AOI and transfer it to your device (see [OSM Data from the Overpass API](OSM Data from the Overpass API) or get a sample sets of data [here] (Sample OSM XML Data))
-* [Command Line XLSForm to XForm Using pyxform](Command Line XLSForm to XForm Using pyxform)
+* Get setup on [Ona](https://stage.ona.io/)
+* Get setup with forms in ODK Collect. You can do this with Ona or via the [Command Line Using pyxform](Command Line XLSForm to XForm Using pyxform)
 
 Check out the beginnings of the [XForms OSM Upload Media Type](XForms OSM Upload Media Type) wiki. Here we can collaborate on the specification of adding the OSM Upload Media Type.
