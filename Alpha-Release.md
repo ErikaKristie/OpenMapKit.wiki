@@ -4,11 +4,11 @@ You can browse to this wiki on your phone and download these APKs directly. Simp
 
 Since ODK Collect has been modified to work with OpenMapKit, you will need to install the following upadated APK of ODK Collect:
 
-https://www.dropbox.com/s/yeej6e2nh0yruqs/ODKCollect_OSMv2.apk
+https://www.dropbox.com/s/z29h7x3yxgglb9b/ODKCollect_OSMv2.apk
 
 We have an example _XForm_ that we have been developing against:
 
-https://www.dropbox.com/s/3exgal2x3hnzgbx/ona_osm_tag4.xml
+https://www.dropbox.com/s/dn2dum4w8y4oqqx/ona_osm_tag4.xml
 
 Put this file in `odk/forms/` using _Windows Explorer_ or Mac's _Android File Transfer_.
 
@@ -22,7 +22,7 @@ https://www.dropbox.com/s/xmtdnof74qo771x/OpenMapKit_v0.6
 
 We have an example offline basemap in MBTiles format.
 
-https://www.dropbox.com/s/0vgkkgtcnwpjzs1/dhaka2015-01-02.mbtiles
+https://www.dropbox.com/s/ni89wjpwn9jtxa3/dhaka2015-01-02.mbtiles
 
 In _Windows Explorer_ or Mac's _Android File Transfer_, put the MBTiles in `openmapkit/mbtiles/`.
 
@@ -30,12 +30,10 @@ In _Windows Explorer_ or Mac's _Android File Transfer_, put the MBTiles in `open
 
 We also have two example OSM files to use. The smaller one loads immediately:
 
-https://www.dropbox.com/s/j0nsb7ib7hq7d33/dhaka_roads_buildings_hospitals_tiny.osm
+https://www.dropbox.com/s/0n11aeayxzj8bb9/dhaka_roads_buildings_hospitals_tiny.osm
 
 This larger one takes several seconds to load:
 
-https://www.dropbox.com/s/fcs0g0w9ajsx33z/dhaka_roads_buildings_hospitals_med.osm
+https://www.dropbox.com/s/w45fc618hi2rl8q/dhaka_roads_buildings_hospitals_med.osm
 
-Put one or both of these files in `openmapkit/osm/`. Whatever is in the directory will be loaded automatically. 
-
-We are currently implementing a progress bar that will show these files loading. A selection UI allowing the user to determine which OSM files are loaded would also make sense.
+Put one or both of these files in `openmapkit/osm/`. Whatever is in the directory will be loaded automatically.
