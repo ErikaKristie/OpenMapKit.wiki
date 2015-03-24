@@ -32,7 +32,7 @@ Below is a list of links to previously generated MBTiles files to get you starte
 
 ## Humanitarian OpenStreetMap
 
-* [Dvizarasekwa, Harare, Zimbabwe - Mar 6 2015](https://www.dropbox.com/s/bcyg1qkdl502evn/dvziarasekwa-hot-all20.mbtiles)
+* [Dvizarasekwa, Harare, Zimbabwe - Mar 24 2015](https://www.dropbox.com/s/bcyg1qkdl502evn/dvziarasekwa-hot-all20.mbtiles)
     * Zoom 12 - 22 (Actually only fetched through 20)
     * Bounding Box: 30.885143 -17.824980 30.967541 -17.784733
     * Command: `tl copy -z 13 -Z 22 -b '30.885143 -17.824980 30.967541 -17.784733' 'http://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png' mbtiles://./dvizarasekwa-hot.mbtiles`
