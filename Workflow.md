@@ -34,6 +34,12 @@
 
 # Configure OSM Data in OMK App
 
+[[ https://cloud.githubusercontent.com/assets/506078/7143739/e0b5c284-e295-11e4-894e-72a68e4d7373.png | height=600px]]
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143740/e0c38054-e295-11e4-83c7-84211150720e.png | height=600px]]
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143741/e0c3eb20-e295-11e4-8ae2-4b9e8dd615df.png | height=600px]]
+
 # Start Blank form in ODK Collect
 
 # Continue Form in OMK App
