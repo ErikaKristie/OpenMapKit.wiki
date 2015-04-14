@@ -8,6 +8,10 @@
 
 # Configure XLSForm in ODK Form Server
 
+![](https://cloud.githubusercontent.com/assets/506078/7144402/1a193dea-e29a-11e4-8e37-6439f1a1c8c0.png)
+
+![](https://cloud.githubusercontent.com/assets/506078/7144401/1a104474-e29a-11e4-89a1-6cbee9acdb44.png)
+
 # Configure Form Server in ODK Collect App
 
 # Download forms from ODK Form Server
