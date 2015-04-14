@@ -32,6 +32,14 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143733/e099c5b6-e295-11e4-8143-c2854cf093c7.png | height = 600px]]
 
+# Copy OSM Data to OMK App
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143552/1cf3858e-e295-11e4-8c13-66cd77653a1e.png ]]
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143550/1ccd2682-e295-11e4-8fc7-07327a62a3c1.png ]]
+
+
+
 # Configure OSM Data in OMK App
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143739/e0b5c284-e295-11e4-894e-72a68e4d7373.png | height=600px]]
