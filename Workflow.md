@@ -40,6 +40,12 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143741/e0c3eb20-e295-11e4-8ae2-4b9e8dd615df.png | height=600px]]
 
+[[ https://cloud.githubusercontent.com/assets/506078/7143743/e0c56306-e295-11e4-8f00-191cd286e070.png | height=600px]]
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143742/e0c46262-e295-11e4-9a87-eda6c4c94170.png | height=600px ]]
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143745/e0dbe70c-e295-11e4-8859-d5aa4676cd32.png | height=600px ]]
+
 # Start Blank form in ODK Collect
 
 # Continue Form in OMK App
