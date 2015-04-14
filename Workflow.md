@@ -74,9 +74,17 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143818/41749b54-e296-11e4-80d3-9fd211ac7d3c.png | height=600px ]]
 
+[[ https://cloud.githubusercontent.com/assets/506078/7143823/418bc694-e296-11e4-92c4-9acf989c95e9.png | height=600px ]]
+
 # Complete Form in ODK Collect App
 
+[[ https://cloud.githubusercontent.com/assets/506078/7143824/418dea64-e296-11e4-8939-3fc81b30facd.png | height=600px ]]
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143825/418fd0d6-e296-11e4-9e9e-1e9c4af0ac77.png | height=600px ]]
+
 # Upload Form Data in ODK Collect App
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143826/41946380-e296-11e4-9a4f-0c4ef0ed2e1e.png | height=600px ]]
 
 # View Form Data on ODK Collect Server
 
