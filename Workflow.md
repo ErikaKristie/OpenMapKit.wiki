@@ -14,8 +14,7 @@
 
 # Install Applications
 
-![](https://cloud.githubusercontent.com/assets/506078/7143724/e07ebd7a-e295-11e4-8c61-8730c4cf53cb.png)
-{:.some-css-class style="width: 200px"}
+[[ https://cloud.githubusercontent.com/assets/506078/7143724/e07ebd7a-e295-11e4-8c61-8730c4cf53cb.png | height = 100px]]
 
 # Configure Form Server in ODK Collect App
 
