@@ -1,7 +1,7 @@
 Welcome to the OpenMapKit wiki!
 
 To use OpenMapKit, you will need to do the following:
-* Install the [Alpha Release](Alpha Release) of OpenMapKit on your mobile device.
+* Install the [latest release](https://github.com/AmericanRedCross/OpenMapKit/wiki/Downloads) of ODK Collect and OpenMapKit on your mobile device.
 * Install the OMK modified version of [OpenDataKit Collect](https://github.com/AmericanRedCross/openmapkit/wiki/Alpha%20Release#odk-collect) that on your mobile device.
 * Get a set of basemap tiles in mbtiles format and transfer it to your device (see [Creating Your Own MBTiles Basemap File](Creating Your Own MBTiles Basemap File))
 * Get an extract of OpenStreetMap data for your AOI and transfer it to your device (see [OSM Data from the Overpass API](OSM Data from the Overpass API) or get a sample sets of data [here] (Sample OSM XML Data))
