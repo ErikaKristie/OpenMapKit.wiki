@@ -22,6 +22,8 @@ This parameter is referenced in the _osm sheet_, between choices and settings.
 
 The _osm sheet_ has three columns: list name, name, and label. This sheet defines the tagging parameters that will be sent to OpenMapKit.
 
+![columns](https://cloud.githubusercontent.com/assets/556367/7406236/e86fcefa-eeb3-11e4-9b71-f90a0e3e593a.png)
+
 __list name__ has two functions. 
 
 1. It defines the set of tags that OpenMapKit will add to an OSM feature.
