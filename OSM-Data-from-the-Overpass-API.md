@@ -69,6 +69,20 @@ out meta;
 out meta qt;
 ```
 
+### Everything that is not a Building or Road in a Bounding Box
+
+[See in Overpass Turbo](http://overpass-turbo.eu/s/96s)
+
+```
+(
+  // not a road or building
+  way["highway"!~"."]["building"!~"."]({{bbox}});
+);
+out meta;
+>;
+out meta qt;
+```
+
 ### Hospitals in a Given Bounding Box
 
 ```
