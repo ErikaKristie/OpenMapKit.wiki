@@ -12,4 +12,4 @@ Put the following OSM XML files in `openmapkit/osm`:
 
 Create an account on [ona.io](http://ona.io).
 
-Upload 
+Download and take a look at the following XLS Spreadsheets:
