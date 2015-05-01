@@ -13,3 +13,16 @@ Put the following OSM XML files in `openmapkit/osm`:
 Create an account on [ona.io](http://ona.io).
 
 Download and take a look at the following XLS Spreadsheets:
+
+http://openmapkit.org/downloads/XLSForms/hot-summit-dc-roads.xlsx
+
+http://openmapkit.org/downloads/XLSForms/hot-summit-dc.xlsx
+
+Other forms to take a look at:
+
+http://openmapkit.org/downloads/XLSForms/example_basic.xls
+
+http://openmapkit.org/downloads/XLSForms/tanzania.xls
+
+http://openmapkit.org/downloads/XLSForms/harare-roads.xlsx
+
