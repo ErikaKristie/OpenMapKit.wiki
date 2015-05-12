@@ -20,7 +20,7 @@ http://openmapkit.org/downloads/XLSForms/hot-summit-dc.xlsx
 
 Other forms to take a look at:
 
-http://openmapkit.org/downloads/XLSForms/example_basic.xls
+http://openmapkit.org/downloads/XLSForms/example_basic.xlsx
 
 http://openmapkit.org/downloads/XLSForms/tanzania.xls
 
