@@ -16,8 +16,7 @@ Put this file in `odk/forms/` using _Windows Explorer_ or Mac's _Android File Tr
 
 You can download the current build of OpenMapKit here:
 
-https://www.dropbox.com/s/ekox1q4iaquupzr/OpenMapKit_v0.8.apk
-https://www.dropbox.com/s/37yf6817ekrtjig/OpenMapKit_v0.7.apk
+http://openmapkit.org/downloads/OpenMapKit/OpenMapKit_v0.9.apk
 
 ### MBTiles
 
