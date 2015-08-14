@@ -1,3 +1,5 @@
+This page includes an example of the tools used in an OpenMapKit demo that was conducted at the Humanitarian OpenStreetMap Team Summit in 2015.
+
 [Install](https://github.com/AmericanRedCross/OpenMapKit/wiki/Downloads) ODK Collect and OpenMapKit on your phone.
 
 Put [this _.mbtiles_ extract](http://openmapkit.org/downloads/sample-mbtiles/hot-summit-dc.mbtiles) of Washington, D.C on your phone via USB in `openmapkit/mbtiles`.
@@ -25,4 +27,3 @@ http://openmapkit.org/downloads/XLSForms/example_basic.xlsx
 http://openmapkit.org/downloads/XLSForms/tanzania.xls
 
 http://openmapkit.org/downloads/XLSForms/harare-roads.xlsx
-
