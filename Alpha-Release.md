@@ -2,25 +2,19 @@ You can browse to this wiki on your phone and download these APKs (application p
 
 ### ODK Collect
 
-Since ODK Collect has been modified to work with OpenMapKit, you will need to install the following upadated APK of ODK Collect:
+You will need to install the following upadated APK of ODK Collect:
 
 http://openmapkit.org/downloads/ODKCollect/ODKCollectOSM_v0.3.apk
 
-We have an example _XForm_ that we have been developing against:
-
-https://www.dropbox.com/s/dn2dum4w8y4oqqx/ona_osm_tag4.xml
-
-Put this file in `odk/forms/` using _Windows Explorer_ or Mac's _Android File Transfer_.
-
 ### OpenMapKit
 
-You can download the current build of OpenMapKit here:
+You can download the most current version of OpenMapKit here:
 
 http://openmapkit.org/downloads/OpenMapKit/OpenMapKit_v0.9.apk
 
 ### MBTiles
 
-We have an example offline basemap in MBTiles format.
+Here is an example of an offline basemap in MBTiles format.
 
 https://www.dropbox.com/s/ni89wjpwn9jtxa3/dhaka2015-01-02.mbtiles
 
@@ -28,7 +22,7 @@ In _Windows Explorer_ or Mac's _Android File Transfer_, put the MBTiles in `open
 
 ### OSM XML
 
-We also have two example OSM files to use. The smaller one loads immediately:
+Here are two example OSM files to use. The smaller one loads immediately:
 
 https://www.dropbox.com/s/0n11aeayxzj8bb9/dhaka_roads_buildings_hospitals_tiny.osm
 
