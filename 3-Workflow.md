@@ -12,16 +12,6 @@ To get started, you will first want to create your survey as an XLSForm. XLSForm
 
 ![](https://cloud.githubusercontent.com/assets/506078/7144403/1a194880-e29a-11e4-923a-f846cf81f379.png)
 
-The primary feature to the forms in OpenDataKit that we have added is the addition of the `osm` question type. Rather than including a geographic point or shape directly in the data of a form, we instead have an `osm` question that refers to an OSM file that gets created in OpenMapKit.
-
-This is particularly important for two reasons:
-
-1. A survey about a specific, identifiable feature on a map is far more useful than a GPS point. There is no ambiguity about the __place__ you are surveying.
-
-2. Surveys can directly enrich OpenStreetMap by systematically adding tags to OSM features. You can create easily accessible public tag information in OpenStreetMap in addition to your private, domain specific ODK survey data.
-
-You can use all of the form functionality currently available in OpenDataKit, but now you can also add `osm` questions. An OSM question is a new "media type", which means that it functions in the survey in the same manor as a photo or video. When an `osm` question is specified in a survey, ODK Collect opens OpenMapKit, providing parameters for the tags to be entered for an OSM feature that you will select.
-
 ## Basic OpenMapKit Example Form
 
 If you download this [Basic OpenMapKit Example](http://openmapkit.org/downloads/XLSForms/example_basic.xlsx) form, you can see a simple OSM question. This question is named `osm_building`. In the type column, it is defined to be `osm`. It also has a parameter of `building_tags`.
@@ -31,6 +21,17 @@ If you download this [Basic OpenMapKit Example](http://openmapkit.org/downloads/
 This parameter is referenced in the _osm sheet_, between choices and settings.
 
 ## OSM Sheet
+
+
+An important feature of OpenMapKit is the addition of the `osm` question type. Rather than including a geographic point or shape directly in the data of a form, we instead have an `osm` question that refers to an OSM file that gets created in OpenMapKit.
+
+This is particularly important for two reasons:
+
+1. A survey about a specific, identifiable feature on a map is far more useful than a GPS point. There is no ambiguity about the __place__ you are surveying.
+
+2. Surveys can directly enrich OpenStreetMap by systematically adding tags to OSM features. You can create easily accessible public tag information in OpenStreetMap in addition to your private, domain specific ODK survey data.
+
+You can use all of the form functionality currently available in OpenDataKit, but now you can also add `osm` questions. An OSM question is a new "media type", which means that it functions in the survey in the same manor as a photo or video. When an `osm` question is specified in a survey, ODK Collect opens OpenMapKit, providing parameters for the tags to be entered for an OSM feature that you will select.
 
 ![osm sheet](https://cloud.githubusercontent.com/assets/556367/7404929/9418893c-ee9f-11e4-9249-b684ff33e16a.png)
 
@@ -64,7 +65,27 @@ Multiple Choice OpenMapKit Tag Question             |  Manual String Value OpenM
 :-------------------------:|:-------------------------:
 ![multiple choice question](https://cloud.githubusercontent.com/assets/556367/7404896/31078528-ee9f-11e4-851f-a8943a66584b.png)  |  ![string value question](https://cloud.githubusercontent.com/assets/556367/7404898/37291566-ee9f-11e4-9f23-b5eee42bdfea.png)
 
+
 # Configure XLSForm in ODK Form Server
+
+ODK Collect renders forms into a sequence of input prompts that apply form logic, entry constraints, and repeating sub-structures. Users work through the prompts and can save the submission at any point. Finalized submissions can be sent to (and new forms downloaded from) a server. 
+   2 	Select Get Blank Form to download blank forms you can fill out. By default, ODK Collect gets forms from a demo installation of ODK Aggregate we have at https://opendatakit.appspot.com.
+   3 	The list of forms you see is from this demo server. Select a form that you want to enter data into. Widgets, New Widgets and Geo Tagger are good examples of forms.
+   4 	You can then go back to the Main Menu and Fill Blank Form. When you are finished with the data entry, mark the data as finalized.
+   5 	Now you can Send Finalized Fom. The data you send goes back to ODK Aggregate, so the results will appear at https://opendatakit.appspot.com.
+   6 	To change ODK Collect preferences, press your device's dedicated Menu button when you are in the ODK Collect start screen. On Android 3.x and 4.x devices without a dedicated Menu button, the Menu button functions are accessed through the narrow vertical glyph of three-small-squares displayed in the top right of the menu bar.
+Useful Notes
+   • 	The Android emulator is slow and buggy. If you can deploy on a real Android device, we highly recommend that approach.
+   • 	Once you are satisfied with how Collect works, you will likely want to setup your own private of Aggregate to store your own forms and data. Use these instructions.
+   • 	Your application url must be given to Collect before it will get forms from and submit data to your copy of Aggregate. In Collect's Main Menu, press the Menu button. Select Change Settings to set https://my-app-id.appspot.com as the server URL.
+   • 	If you are using the emulator to connect to a localhost Aggregate instance, your url will be http://10.0.2.2:8080. Read emulator networking help for more.
+   • 	Forms you design do not have to be uploaded to Aggregate for them to be used. They can be manually added to the device. Simply place them in the /odk/forms folder on your Android device's SD card.
+   • 	Like forms, data does not have to be sent to Aggregate. You write an HTTP post to any web server or use an offline processor like Kobo Post Processor. You can also retrieve them from /odk/instances folder on your Android device's SD card.
+   • 	If you want to debug what Android or Collect is doing, install the Android SDK and adb logcat to get a trace.
+   • 	Use the Android SDK's adb tool if you need to install/uninstall the ODK Collect APK file when you are without an Internet connection.
+   • 	If you'd like to fill out forms in a web browser (say, on a laptop), try Enketo or PurcForms or TouchForms.
+ 
+
 
 ![](https://cloud.githubusercontent.com/assets/506078/7144402/1a193dea-e29a-11e4-8e37-6439f1a1c8c0.png)
 
