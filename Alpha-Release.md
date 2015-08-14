@@ -1,4 +1,4 @@
-You can browse to this wiki on your phone and download these APKs directly. Simply find the APK in your file browser, and select it on your phone.
+You can browse to this wiki on your phone and download these APKs (application package files) directly. Simply find the APK in your file browser, and select it on your phone.
 
 ### ODK Collect
 
