@@ -1,4 +1,10 @@
-# Create or Modify XLSForm
+To get started, you will first want to create your survey as an XLSForm. XLSForm is a tool to simplify the creation of forms. Authoring is done in a human readable format using a familiar tool that almost everyone knows - Excel.Forms can be designed with Excel and XLSForm will convert them to XForms, a popular open form standard, that can be used with ODK tools. XLSform.org provides a great resource on how to design the forms.
+
+*Useful notes:
+- Forms do not have to be uploaded to Aggregate before they are used. They can be manually added to Collect. Simply place them in the /odk/forms folder on your Android device’s SD card.
+- For a simpler, more user friendly form designer, try Build. For more powerful form designers, try Vellum, Kobo, or Enketo or PurcForms. 
+
+# XLSForm Form Example
 
 ![](https://cloud.githubusercontent.com/assets/506078/7144405/1a1ae4a6-e29a-11e4-9467-ccc7404feaf5.png)
 
