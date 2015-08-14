@@ -1,4 +1,8 @@
-How to Use OpenMapKit
+OpenMapKit
+
+OpenMapKit provides a structured, yet simple, OpenStreetMap field data collection surveying tool for field data collection projects.
+
+OpenMapKit allows users to create professional quality mobile data collection surveys for field data collection. In the field, you can answer survey questions, and select existing OpenStreetMap features to add specific attributes in response to a structured survey and using a specified tagging scheme.
 
 To use OpenMapKit, you will need to do the following:
 * Install the [latest release](https://github.com/AmericanRedCross/OpenMapKit/wiki/Downloads) of ODK Collect and OpenMapKit on your Android mobile device.
