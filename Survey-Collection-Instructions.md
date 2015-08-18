@@ -37,3 +37,8 @@
 # Upload Form Data in ODK Collect App
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143826/41946380-e296-11e4-9a4f-0c4ef0ed2e1e.png | height=600px ]]
+
+
+![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-34-36.png)
+
+
