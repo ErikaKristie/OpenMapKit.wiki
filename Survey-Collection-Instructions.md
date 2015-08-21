@@ -74,4 +74,6 @@ De acuerdo.
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-45-20.png)
 Fin! 
 
-Los próximos pasos son: ver los datos del formulario en el servidor de ODK Collect, descargar los que quieres subir a OSM, validar y verificar los datos de OSM en JOSM, y subir los datos de OSM a "OSM Planet."
+
+
+Los próximos pasos son: ver los datos del formulario en el servidor de ODK Collect, descargar los que quieres subir a OSM, validar y verificar los datos de OSM en JOSM, y subir los datos de OSM a "OSM Planet." Mas detalles aquí: https://github.com/ErikaKristie/OpenMapKit/wiki/View-Form-Data-to-ODK-Collect. 
