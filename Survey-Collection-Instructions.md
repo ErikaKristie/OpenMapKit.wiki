@@ -1,4 +1,4 @@
-# Start Blank form in ODK Collect
+# Empezar un formulario en blanco en ODK Collect
 
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-34-36.png)
 
@@ -8,14 +8,13 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143737/e0ae9540-e295-11e4-8b4a-2a44d0e58618.png | height=600px ]]
 
-# Continue Form in OMK App
+# Continua un formulario en el OMK App
 
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-36-07.png)
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143738/e0aff584-e295-11e4-9438-0490e06decfd.png | height=600px ]]
 
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-38-10.png)
-
 
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-39-33.png)
 
@@ -43,13 +42,13 @@
 
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-43-46.png)
 
-# Complete Form in ODK Collect App
+# Completar un formulario en el ODK Collect App
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143824/418dea64-e296-11e4-8939-3fc81b30facd.png | height=600px ]]
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143825/418fd0d6-e296-11e4-9e9e-1e9c4af0ac77.png | height=600px ]]
 
-# Upload Form Data in ODK Collect App
+# Subir datos de un formulario finalizado en el ODK Collect App
 
 ![](https://github.com/mikelmaron/OpenMapKit/blob/gh-pages/images/Screenshot_2015-08-18-10-44-30.png)
 
