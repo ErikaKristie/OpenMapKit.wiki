@@ -12,7 +12,7 @@ Este pagina explica como navegar en el formulario; como avanzar a la próxima pa
 [[ https://cloud.githubusercontent.com/assets/506078/7143737/e0ae9540-e295-11e4-8b4a-2a44d0e58618.png | height=600px ]]
 En este formulario de "Buildings," las instrucciones son para "tag" atributos a edificios. Este ejemplo incluye algunas "tags" requeridos.
 
-Vas a ver una opción para abrir OpenMapKit para recopilar datos geoespaciales. ODK también puede permitir que recoges otros tipos de información en su formulario, por ejemplo, fotos, observaciones, y el nombre del encuestador. En este documento, vamos a ver los pasos crear datos geoespaciales usando ODK Collect y OpenMapKit.
+Vas a ver una opción para abrir OpenMapKit para recopilar datos geoespaciales. ODK también puede permitir que recoges otros tipos de información en su formulario, por ejemplo, fotos, observaciones, y el nombre del encuestador. Este documento explica los pasos para crear datos geoespaciales usando ODK Collect y OpenMapKit.
 
 # Continua un formulario en el OMK App
 
